@@ -19,8 +19,7 @@
 		"url": "git+https://github.com/YOUR_GITHUB_USERNAME/companion-module-internetclicker.git"
 	},
 	"engines": {
-		"node": "^22.20",
-		"yarn": "^4"
+		"node": "^22.20"
 	},
 	"dependencies": {
 		"@companion-module/base": "2.0.4"
@@ -44,5 +43,6 @@
 		"*.{ts,tsx,js,jsx}": [
 			"yarn lint:raw --fix"
 		]
-	}
+	},
+	"packageManager": "yarn@4.18.0"
 }
